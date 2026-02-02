@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; }
+header { background-color: #333; color: white; padding: 10px; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+main { padding: 20px; line-height: 1.6; }
+section { margin-top: 20px; border-top: 1px solid #ccc; }
+footer { text-align: center; font-size: 0.8em; margin-top: 30px; }
+h1 { color: #4CAF50; }
+a { text-decoration: none; color: blue; }
+* { box-sizing: border-box; margin: 0; }
+/* Final CSS styles */
