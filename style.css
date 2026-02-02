@@ -6,3 +6,4 @@ section { margin-top: 20px; border-top: 1px solid #ccc; }
 footer { text-align: center; font-size: 0.8em; margin-top: 30px; }
 h1 { color: #4CAF50; }
 a { text-decoration: none; color: blue; }
+* { box-sizing: border-box; margin: 0; }
